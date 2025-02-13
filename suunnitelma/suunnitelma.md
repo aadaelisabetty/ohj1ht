@@ -6,46 +6,43 @@ Poista sitten *kaikki* suluilla merkityt ohjetekstit.)
 
 ## Tietoja 
 
-Tekijä: (Etunimi Sukunimi)
+Tekijä: Aada Riihimäki
 
-Työ git-varaston osoite: <https://gitlab.jyu.fi/anlakane/ohj1ht> (*Korvaa* tämä osoite oman git-varastosi osoitteella)
+Työ git-varaston osoite: <https://gitlab.jyu.fi/aaelriih/ohj1ht>
 
-Pelin nimi: (Nimi)
+Pelin nimi: Tornitalo
 
-Pelialusta: Windows/macOS/Linux (Valitse alusta)
+Pelialusta: Windows
+Pelaajien lukumäärä: 1
+Pelin tarina:
 
-Pelaajien lukumäärä: 1/2/3/4 (Valitse pelaajien lukumäärä)
-
-## Pelin tarina
-
-(Pelin tarina.)
+Kuinka korkean tornitalon voit rakentaa, ilman sen kaatumista kumoon
 
 ## Pelin idea ja tavoitteet
 
-(Pelin idea ja tavoitteet.)
+Tornitaloa luodaan blokeista jotka liikkuvat edestakaisin, tavoitteena tiputtaa juuri oikeassa kohdassa niin, että blokit kasaantuvat torniksi. Jos osuma ei tarpeeksi hyvä game over.
 
 ## Hahmotelma pelistä
 
-(Kun olet lisännyt suunnitelmakuvan tähän hakemistoon, linkitä se tähän alle. Alla on esimerkkikuvan linkitys.)
+![tornitalo hahmotelma 1](tornitalo%20hahmotelma%201.png)
 
-![Esimerkkikuva](esimerkkikuva.png "Esimerkkikuva")
 
 ## Toteutuksen suunnitelma
 
 Helmikuu
 
-- (Tavoite 1)
-- (Tavoite 2)
-- (Tavoite 3)
+- pohjan tekeminen
+- Blokkien luominen ja liikkeellepano
+- blokkien kaatuminen
 
 Maaliskuu
 
-- (Tavoite 1)
-- (Tavoite 2)
-- (Tavoite 3)
+- erilaisten blokkien luonti ja vaihtelu
+- liikkuva tausta/ torni
+- korkeuslaskuri/pistelaskuri
 
 Jos aikaa jää
 
-- (Tavoite 1)
-- (Tavoite 2)
-- (Tavoite 3)
+- söpöt grafiikat
+- nopeutus jos x korkeudessa
+

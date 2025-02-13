@@ -8,4 +8,4 @@ Kirjoita suunnitelma tiedostoon [suunnitelma.md](suunnitelma.md). Noudata Markdo
 
 ## Kuva / kuvat
 
-Kansiossa on yksi esimerkkikuva ([esimerkkikuva.png](esimerkkikuva.png)). Voit poistaa tuon tiedoston kun olet lisännyt kansioon kuvasi.
+Kansiossa on yksi esimerkkikuva (](esimerkkikuva.png)). Voit poistaa tuon tiedoston kun olet lisännyt kansioon kuvasi.
