@@ -1,14 +1,42 @@
-# Pohja Ohjelmointi 1 -kurssin harjoitustöiden Git-varastoille.
+\# Kerää kylä
 
-Tämä on pohja Ohjelmointi 1 -kurssin harjoitustöiden Git-varastoille.
-Opiskelija _forkkaa_ tämän repon omaa harjoitustyötään varten.
-`fork`-toiminto löytyy sivun yläreunasta.
 
-Muokkaa <https://gitlab.jyu.fi>-palvelussa oman projektisi asetuksia kohdassa Settings.
-Vaihda _ainakin_ näkyvyysasetus kohtaan public, jotta ohjaaja pääsee tarkastelemaan työtäsi.
 
-Sekä suunnitelman että pelin muokkaamisen tulee tapahtua Git-työkaluja käyttäen.
-Tiedostojen lisääminen tai muokkaaminen GitLab-palvelun kautta (selaimessa) **on
-ehdottomasti kielletty**.
+Ohjelmointi 1 -kurssin harjoitustyö. Peli on tehty C#:lla ja Jypeli-kirjastolla.
 
-Lue Git-versiohallinnan tarkemmat käyttöohjeet TIMistä: <https://tim.jyu.fi/view/kurssit/tie/ohj1/harjoitustyo/git>
+
+
+\## Pelin idea
+
+Pelaaja liikuttaa koria ruudun alareunassa ja kerää taivaalta putoavia taloja. Samalla pitää väistellä kiviä.
+
+
+
+\- Talo: +1 piste
+
+\- Kivi: -1 piste
+
+\- Häviö: 3 osumaa kiveen
+
+\- Voitto: 20 pistettä (saa nimikkeen pormestari)
+
+
+
+\## Ohjaimet
+
+\- Vasen ja oikea nuolinäppäin: liikuta koria
+
+\- F1: ohjeet
+
+\- Esc: lopeta peli
+
+
+
+\## Tekijä
+
+@aaelriih @aadaelisabetty
+
+
+
+
+
