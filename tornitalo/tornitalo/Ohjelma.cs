@@ -1,26 +1,20 @@
-﻿#region Using Statements
+﻿
 
 using System;
-using System.Collections.Generic;
-using System.Linq;
 
-#endregion
+namespace Keraakyla;
 
-namespace tornitalo
+/// <summary>
+/// Ohjelman aloituspisteen sisältävä luokka.
+/// </summary>
+public static class Ohjelma
 {
     /// <summary>
-    /// The main class.
+    /// Käynnistää pelin.
     /// </summary>
-    public static class Program
+    public static void Main()
     {
-        /// <summary>
-        /// The main entry point for the application.
-        /// </summary>
-        [STAThread]
-        static void Main()
-        {
-            using var game = new tornitalo();
-            game.Run();
-        }
+        using var peli = new keraakyla();
+        peli.Run();
     }
 }

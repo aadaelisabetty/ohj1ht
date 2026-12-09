@@ -8,6 +8,11 @@
     <ItemGroup>
         <PackageReference Include="Jypeli.NET" Version="11.*"/>
         <PackageReference Include="Jypeli.FarseerPhysics.NET" Version="2.*"/>
+        <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.2.1105" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Folder Include="kontent\" />
     </ItemGroup>
 
 </Project>
